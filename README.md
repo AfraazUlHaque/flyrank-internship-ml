@@ -1,3 +1,11 @@
+# FlyRank ML Internship: my work
+
+My notebooks for the FlyRank ML internship on search ranking and discoverability, weeks 1 to 5 so far. They are in [`work/notebooks/`](work/notebooks/).
+
+The guide below comes from the course starter repository.
+
+---
+
 # FlyRank ML Internship — Starter Repo
 
 **Applied Search Intelligence: Google Search Ranking & Discoverability**
